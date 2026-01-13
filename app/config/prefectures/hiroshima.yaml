@@ -1,0 +1,10 @@
+# 広島県の区域設定（各市町村データを統合）
+# 注意: 広島市のデータは含まれていません
+name: 広島県
+layers:
+  - key: takuchi
+    label: 宅地造成等工事規制区域
+    relpath: hiroshima/merged/hiroshima_takuchi_merged.shp
+  - key: tokutei
+    label: 特定盛土等規制区域
+    relpath: hiroshima/merged/hiroshima_tokutei_merged.shp

@@ -1,0 +1,9 @@
+# 岡山県の区域設定
+name: 岡山県
+layers:
+  - key: takuchi
+    label: 宅地造成等工事規制区域
+    relpath: takuchi/岡山県_宅地造成等工事規制区域.shp
+  - key: tokutei
+    label: 特定盛土等規制区域
+    relpath: tokutei/岡山県_特定盛土等規制区域.shp

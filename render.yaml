@@ -1,0 +1,18 @@
+services:
+  # 盛土規制区域判定API
+  - type: web
+    name: geo-checker-api
+    env: python
+    region: singapore  # またはoregon（米国西海岸）、frankfurt（ヨーロッパ）
+    plan: free  # 開発用：free、本番用：starter以上
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.api.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+      # 本番環境で必要な環境変数があればここに追加
+      # - key: ENV_NAME
+      #   value: production
+    healthCheckPath: /health
+    # デプロイ時の設定
+    autoDeploy: true  # mainブランチへのPushで自動デプロイ
